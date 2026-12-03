@@ -1,0 +1,1 @@
+ALTER TABLE `learning_assignments` MODIFY COLUMN `updatedAt` timestamp(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3);

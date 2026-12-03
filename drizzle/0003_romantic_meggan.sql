@@ -1,0 +1,1 @@
+ALTER TABLE `learning_materials` MODIFY COLUMN `transcript` mediumtext NOT NULL;
